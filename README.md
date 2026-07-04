@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/qianjue-cn-openweathermcp-badge.png)](https://mseep.ai/app/qianjue-cn-openweathermcp)
+
 # OpenWeatherMap MCP Server
 
 [English](README.md) | [中文](README_zh.md)
