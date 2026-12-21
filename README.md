@@ -319,7 +319,7 @@ Issues and Pull Requests are welcome!
 
 ## 📄 License
 
-MIT License
+MITNC-1.0 License
 
 ## 🔗 Related Links
 

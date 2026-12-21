@@ -279,7 +279,7 @@ npm run lint
 
 ## 📄 许可证
 
-MIT License
+MITNC-1.0 License
 
 ## 🔗 相关链接
 
